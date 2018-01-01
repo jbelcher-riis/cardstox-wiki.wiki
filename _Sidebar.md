@@ -1,4 +1,6 @@
 [Home](https://github.com/jbelcher-riis/cardstox-wiki/wiki)
-[DOD] (https://github.com/jbelcher-riis/cardstox-wiki/wiki/Definition-of-Done)
+
+[DOD](https://github.com/jbelcher-riis/cardstox-wiki/wiki/Definition-of-Done)
+
 Technical
 * [SDD](https://github.com/jbelcher-riis/cardstox-wiki/wiki/SDD)
